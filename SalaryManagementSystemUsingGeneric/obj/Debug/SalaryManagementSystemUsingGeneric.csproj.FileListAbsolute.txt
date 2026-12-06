@@ -1,0 +1,7 @@
+D:\Shakib Hossain\CS\SalaryManagementSystemUsingGeneric\bin\Debug\SalaryManagementSystemUsingGeneric.exe.config
+D:\Shakib Hossain\CS\SalaryManagementSystemUsingGeneric\bin\Debug\SalaryManagementSystemUsingGeneric.exe
+D:\Shakib Hossain\CS\SalaryManagementSystemUsingGeneric\bin\Debug\SalaryManagementSystemUsingGeneric.pdb
+D:\Shakib Hossain\CS\SalaryManagementSystemUsingGeneric\obj\Debug\SalaryManagementSystemUsingGeneric.csproj.AssemblyReference.cache
+D:\Shakib Hossain\CS\SalaryManagementSystemUsingGeneric\obj\Debug\SalaryManagementSystemUsingGeneric.csproj.CoreCompileInputs.cache
+D:\Shakib Hossain\CS\SalaryManagementSystemUsingGeneric\obj\Debug\SalaryManagementSystemUsingGeneric.exe
+D:\Shakib Hossain\CS\SalaryManagementSystemUsingGeneric\obj\Debug\SalaryManagementSystemUsingGeneric.pdb
